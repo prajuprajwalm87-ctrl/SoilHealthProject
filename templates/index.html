@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Soil Health Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav style="background:#1b5e20;padding:15px;text-align:center;">
+    <a href="/" style="color:white;margin:20px;text-decoration:none;">🏠 Home</a>
+    <a href="/dashboard" style="color:white;margin:20px;text-decoration:none;">📋 Dashboard</a>
+    <a href="/history" style="color:white;margin:20px;text-decoration:none;">📊 History</a>
+    <a href="/logout" style="color:white;margin:20px;text-decoration:none;">🚪 Logout</a>
+</nav>
+
+<div class="container">
+
+<h1>🌱 Soil Health Detection</h1>
+
+<form action="/predict" method="POST">
+
+<input type="number" name="N" placeholder="Nitrogen (N)" required>
+
+<input type="number" name="P" placeholder="Phosphorus (P)" required>
+
+<input type="number" name="K" placeholder="Potassium (K)" required>
+
+<input type="number" step="0.1" name="temperature" placeholder="Temperature" required>
+
+<input type="number" step="0.1" name="humidity" placeholder="Humidity" required>
+
+<input type="number" step="0.1" name="ph" placeholder="pH" required>
+
+<input type="number" step="0.1" name="rainfall" placeholder="Rainfall" required>
+
+<button type="submit">Predict Crop</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Prediction Result</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Prediction Result</h1>
+
+<div class="result">
+
+🌾 Recommended Crop
+
+<h2>{{ crop }}</h2>
+
+🌱 Recommended Fertilizer
+
+<hr>
+
+<h2>🌱 Soil Health Score</h2>
+
+<h1>{{ score }} / 100</h1>
+
+<h2>Status: {{ status }}</h2>
+<h3>{{ fertilizer }}</h3>
+
+</div>
+
+<br>
+
+<a href="/">Predict Again</a>
+
+<br>
+
+<a href="/dashboard">Dashboard</a>
+<br><br>
+
+<a href="/download">
+    📄 Download Report
+</a>
+</div>
+
+</body>
+
+</html>

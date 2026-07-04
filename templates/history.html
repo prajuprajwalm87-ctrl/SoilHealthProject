@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction History</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:20px;
+        }
+
+        th,td{
+            border:1px solid #ccc;
+            padding:10px;
+            text-align:center;
+        }
+
+        th{
+            background:#2e7d32;
+            color:white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="container" style="width:95%;">
+
+<h1>📊 Prediction History</h1>
+
+<table>
+
+<tr>
+    <th>Crop</th>
+    <th>N</th>
+    <th>P</th>
+    <th>K</th>
+    <th>Temperature</th>
+    <th>Humidity</th>
+    <th>pH</th>
+    <th>Rainfall</th>
+</tr>
+
+{% for r in records %}
+
+<tr>
+    <td>{{ r.crop }}</td>
+    <td>{{ r.nitrogen }}</td>
+    <td>{{ r.phosphorus }}</td>
+    <td>{{ r.potassium }}</td>
+    <td>{{ r.temperature }}</td>
+    <td>{{ r.humidity }}</td>
+    <td>{{ r.ph }}</td>
+    <td>{{ r.rainfall }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/dashboard">← Dashboard</a>
+
+</div>
+
+</body>
+</html>
